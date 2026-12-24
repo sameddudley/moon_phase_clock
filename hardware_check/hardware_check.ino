@@ -53,6 +53,10 @@ void flash(int pin) {
 void setup() {
   Serial.begin(115200);
 
+  
+}
+
+void loop() {
   pinMode(LED_UP_PIN, OUTPUT);
   pinMode(LED_SOON_PIN, OUTPUT);
   pinMode(LED_DOWN_PIN, OUTPUT);
@@ -78,8 +82,4 @@ void setup() {
 
   moveTo(0);
   Serial.println("Test complete");
-}
-
-void loop() {
-  // Nothing to do: the servo holds at 0.
 }
