@@ -17,4 +17,4 @@ Blue lights mean the moon is above the horizon.
 
 ## Hardware
 The clock is powered by an ESP32 C3 SuperMini development board and attaches to a MicroServo SG90 and nine LEDs. The three LEDs are attached to pins on the development board and are wired in parallel with their own resistor.
-The servo is wired to the XXX and is attached to the hand and secured (poorly) to the back of the clock face. The board accesses wifi and gets updates from the MET Norway API.
+The servo is wired to the microcontroller and is attached to the hand and secured (poorly) to the back of the clock face. The board accesses wifi and gets updates from the MET Norway API.
